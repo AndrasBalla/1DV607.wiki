@@ -7,3 +7,4 @@ Welcome to the 1DV607 wiki! This is a wiki for the course 1dv607 used by Andras 
 Changes for the final hand-in:  
 Changes to soft seventeen.  
 Fixed the missing parts of the diagram.  
+Made changes to the duplication of code problem.
