@@ -3,5 +3,5 @@ Incomming:
 [am222xb](https://github.com/AndrasBalla/1DV607/blob/master/black_jack_grade2/BlackJack/reviews/peer_review_folep02.pdf)
 
 Outgoing:  
-[ch22xb](https://github.com/AndrasBalla/1DV607/blob/master/black_jack_grade2/BlackJack/reviews/ws3_ch22xb.pdf)
+[ch22xb](https://github.com/AndrasBalla/1DV607/blob/master/black_jack_grade2/BlackJack/reviews/ws3_ch22xb.pdf)  
 [nc222cv](https://github.com/AndrasBalla/1DV607/blob/master/black_jack_grade2/BlackJack/reviews/ws3_nc222cv.pdf)
