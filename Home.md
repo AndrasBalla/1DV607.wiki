@@ -6,6 +6,6 @@ There is a Jar file in the Blackjack folder. Run by entering: "java -jar blackja
 
 #Final
 ![](https://github.com/AndrasBalla/1DV607/blob/master/black_jack_grade2/BlackJack/diagram/ws3g2final.png)
-Changes for the final hand-in:
-Changes to soft seventeen.
-Fixed the missing parts of the diagram.
+Changes for the final hand-in:  
+Changes to soft seventeen.  
+Fixed the missing parts of the diagram.  
