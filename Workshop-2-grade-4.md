@@ -1,0 +1,1 @@
+![](https://github.com/AndrasBalla/1DV607/blob/master/happy_pirat_grade4/diagrams/ws2grade4.png)
